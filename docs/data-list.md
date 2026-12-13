@@ -14,7 +14,7 @@ Items are grouped by page/section. Priority is marked:
 | # | Data | Where Used | Priority | Notes |
 |---|------|-----------|----------|-------|
 | 1.1 | Phone: `+91 97112 21918` | All pages — top bar, footer, contact cards | 🔴 | Primary number |
-| 1.2 | Phone: `+91 98102 29770` | contact.html — contact cards only | 🔴 | Second number |
+| 1.2 | Phone: `+91 99999 05792` | contact.html — contact cards only | 🔴 | Second number |
 | 1.3 | WhatsApp: `+91 97112 21918` | All pages — floating button + CTA | 🔴 | Confirm WhatsApp is active on this number |
 | 1.4 | Email: `aggarwalindustries311@gmail.com` | All pages | 🔴 | Confirm this is the monitored business email |
 | 1.5 | Address: `A-003/11, Site-V, Kasna Industrial Area, Gautam Budh Nagar, Greater Noida – 201310` | contact.html | 🔴 | Confirm full postal address and PIN code |

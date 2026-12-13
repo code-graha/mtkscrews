@@ -157,7 +157,7 @@ function brandedEmailShell(heading, intro, bodyHtml, ctaUrl, ctaLabel) {
     + '<div style="background:' + BRAND_NAVY + ';padding:24px 32px;text-align:center;color:#9ca3af;font-size:12px;line-height:1.6;">'
     + '<p style="margin:0 0 8px;color:#ffffff;font-weight:bold;">MTK Screws – Aggarwal Industries</p>'
     + '<p style="margin:0 0 8px;">A-003/11, Site-V, Kasna Industrial Area, Greater Noida, UP – 201310, India</p>'
-    + '<p style="margin:0;">+91 97112 21918 &nbsp;|&nbsp; +91 98102 29770 &nbsp;|&nbsp; aggarwalindustries311@gmail.com</p>'
+    + '<p style="margin:0;">+91 97112 21918 &nbsp;|&nbsp; +91 99999 05792 &nbsp;|&nbsp; aggarwalindustries311@gmail.com</p>'
     + '</div>'
 
     + '</div>'

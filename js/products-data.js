@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   contact: {
     phone1:    '+91 97112 21918',
     phone1Url: 'tel:+919711221918',
-    phone2:    '+91 98102 29770',
+    phone2:    '+91 99999 05792',
     phone2Url: 'tel:+919999905792',
     email:     'aggarwalindustries311@gmail.com',
     whatsapp:  'https://wa.me/919711221918?text=Hi',
