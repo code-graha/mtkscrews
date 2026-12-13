@@ -1,6 +1,7 @@
 # Archived / unused project files (old docs, backups, exports) — not part of the site
 _archive/
 .claude/
+assets/new/
 
 # npm dependencies (tailwindcss, sharp) — reinstall with `npm install`
 node_modules/

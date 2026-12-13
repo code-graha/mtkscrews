@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
     phone1:    '+91 97112 21918',
     phone1Url: 'tel:+919711221918',
     phone2:    '+91 98102 29770',
-    phone2Url: 'tel:+919810229770',
+    phone2Url: 'tel:+919999905792',
     email:     'aggarwalindustries311@gmail.com',
     whatsapp:  'https://wa.me/919711221918?text=Hi',
     address:   'A-003/11, Site-V, Kasna Industrial Area,<br>Greater Noida, UP – 201310',
